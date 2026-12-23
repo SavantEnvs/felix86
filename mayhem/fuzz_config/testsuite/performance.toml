@@ -1,0 +1,8 @@
+[Performance]
+max_block_size = 300
+protect_pages = false
+unsafe_math = true
+reduced_precision = 2
+[CPUID]
+no_avx = true
+cpu_name = "Fuzz CPU"

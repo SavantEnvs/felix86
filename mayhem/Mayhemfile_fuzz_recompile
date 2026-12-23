@@ -1,0 +1,9 @@
+project: savantenvs/felix86
+target: fuzz_recompile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_recompile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_recompile
+    libfuzzer: true
+    timeout: 10
