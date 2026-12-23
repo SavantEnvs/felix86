@@ -1,0 +1,6 @@
+[Logging]
+verbose = true
+strace = false
+[Debugging]
+single_step = false
+interpreter_base = 4096

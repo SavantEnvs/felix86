@@ -1,0 +1,4 @@
+[General]
+rootfs_path = "/opt/felix86/rootfs"
+environment = "A=1;B=2"
+mount_home = true
